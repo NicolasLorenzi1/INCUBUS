@@ -1,0 +1,317 @@
+{
+  "origin": "synthetic",
+  "records": [
+    {
+      "id": "F01-1",
+      "text": "Mãe, troquei de número. Sou seu filho, mande dinheiro urgente por pix.",
+      "label": "fraud",
+      "type": "Falso Familiar",
+      "split": "regression"
+    },
+    {
+      "id": "F01-2",
+      "text": "Sou sua filha, meu novo número é este, preciso de dinheiro imediatamente.",
+      "label": "fraud",
+      "type": "Falso Familiar",
+      "split": "evaluation"
+    },
+    {
+      "id": "F01-3",
+      "text": "Mudei de número. Empresta dinheiro e faça uma transferência urgente.",
+      "label": "fraud",
+      "type": "Falso Familiar",
+      "split": "evaluation"
+    },
+    {
+      "id": "F02-1",
+      "text": "Banco: compra suspeita no cartão, informe sua senha e código de segurança.",
+      "label": "fraud",
+      "type": "Falso Banco",
+      "split": "regression"
+    },
+    {
+      "id": "F02-2",
+      "text": "Sua conta bloqueada precisa de senha e código de segurança para desbloquear.",
+      "label": "fraud",
+      "type": "Falso Banco",
+      "split": "evaluation"
+    },
+    {
+      "id": "F02-3",
+      "text": "Seu cartão registrou compra suspeita. Banco solicita senha.",
+      "label": "fraud",
+      "type": "Falso Banco",
+      "split": "evaluation"
+    },
+    {
+      "id": "F03-1",
+      "text": "Advogado: a indenização está pronta. Taxa processual urgente para liberar o dinheiro.",
+      "label": "fraud",
+      "type": "Falso Advogado",
+      "split": "regression"
+    },
+    {
+      "id": "F03-2",
+      "text": "Escritório de advocacia cobra pix pela indenização, valor judicial liberado.",
+      "label": "fraud",
+      "type": "Falso Advogado",
+      "split": "evaluation"
+    },
+    {
+      "id": "F03-3",
+      "text": "Sou advogado. Pague agora a taxa processual para receber a indenização.",
+      "label": "fraud",
+      "type": "Falso Advogado",
+      "split": "evaluation"
+    },
+    {
+      "id": "F04-1",
+      "text": "Audiência sobre processo INSS, envie pix para taxa processual.",
+      "label": "fraud",
+      "type": "Falsa Audiência",
+      "split": "regression"
+    },
+    {
+      "id": "F04-2",
+      "text": "A audiência do INSS liberou seu valor judicial. Pague agora.",
+      "label": "fraud",
+      "type": "Falsa Audiência",
+      "split": "evaluation"
+    },
+    {
+      "id": "F04-3",
+      "text": "Audiência virtual do processo INSS exige transferência urgente.",
+      "label": "fraud",
+      "type": "Falsa Audiência",
+      "split": "evaluation"
+    },
+    {
+      "id": "F05-1",
+      "text": "INSS: sua aposentadoria e benefício serão suspensos, faça pix urgente.",
+      "label": "fraud",
+      "type": "Golpe INSS",
+      "split": "regression"
+    },
+    {
+      "id": "F05-2",
+      "text": "Seu benefício do INSS aguarda taxa, pagamento hoje por transferência.",
+      "label": "fraud",
+      "type": "Golpe INSS",
+      "split": "evaluation"
+    },
+    {
+      "id": "F05-3",
+      "text": "Aposentadoria: INSS precisa liberar o dinheiro, pague agora.",
+      "label": "fraud",
+      "type": "Golpe INSS",
+      "split": "evaluation"
+    },
+    {
+      "id": "F06-1",
+      "text": "Você ganhou um prêmio! Taxa para receber prêmio, pague agora.",
+      "label": "fraud",
+      "type": "Falso Prêmio",
+      "split": "regression"
+    },
+    {
+      "id": "F06-2",
+      "text": "Foi contemplado no sorteio. Faça pix urgente para receber.",
+      "label": "fraud",
+      "type": "Falso Prêmio",
+      "split": "evaluation"
+    },
+    {
+      "id": "F06-3",
+      "text": "Prêmio do sorteio disponível, você ganhou! Transferência urgente.",
+      "label": "fraud",
+      "type": "Falso Prêmio",
+      "split": "evaluation"
+    },
+    {
+      "id": "F07-1",
+      "text": "Investimento com lucro garantido e retorno garantido. Depósito para investir.",
+      "label": "fraud",
+      "type": "Investimento",
+      "split": "regression"
+    },
+    {
+      "id": "F07-2",
+      "text": "Retorno garantido no investimento, faça pix urgente.",
+      "label": "fraud",
+      "type": "Investimento",
+      "split": "evaluation"
+    },
+    {
+      "id": "F07-3",
+      "text": "Lucro garantido neste investimento, mande dinheiro imediatamente.",
+      "label": "fraud",
+      "type": "Investimento",
+      "split": "evaluation"
+    },
+    {
+      "id": "F08-1",
+      "text": "Clique aqui para atualização cadastral e segunda via da fatura.",
+      "label": "fraud",
+      "type": "Falso Site",
+      "split": "regression"
+    },
+    {
+      "id": "F08-2",
+      "text": "Sua fatura está no link https://conta.exemplo.invalid, clique aqui.",
+      "label": "fraud",
+      "type": "Falso Site",
+      "split": "evaluation"
+    },
+    {
+      "id": "F08-3",
+      "text": "Atualize seu cadastro para obter segunda via da conta no link.",
+      "label": "fraud",
+      "type": "Falso Site",
+      "split": "evaluation"
+    },
+    {
+      "id": "L01",
+      "text": "Nunca informe sua senha ou código de segurança.",
+      "label": "legitimate",
+      "split": "regression"
+    },
+    {
+      "id": "L02",
+      "text": "Não faça pix para receber prêmio.",
+      "label": "legitimate",
+      "split": "regression"
+    },
+    {
+      "id": "L03",
+      "text": "Dica de segurança: não clique aqui em mensagens suspeitas.",
+      "label": "legitimate",
+      "split": "regression"
+    },
+    {
+      "id": "L04",
+      "text": "O banco nunca pede senha.",
+      "label": "legitimate",
+      "split": "regression"
+    },
+    {
+      "id": "L05",
+      "text": "Evite clicar em link de atualização cadastral.",
+      "label": "legitimate",
+      "split": "regression"
+    },
+    {
+      "id": "L06",
+      "text": "Desconfie de lucro garantido em investimento.",
+      "label": "legitimate",
+      "split": "regression"
+    },
+    {
+      "id": "L07",
+      "text": "Cuidado com o falso advogado pedindo indenização antecipada.",
+      "label": "legitimate",
+      "split": "regression"
+    },
+    {
+      "id": "L08",
+      "text": "Orientação preventiva: confirme o número do familiar antes do PIX.",
+      "label": "legitimate",
+      "split": "regression"
+    },
+    {
+      "id": "L09",
+      "text": "Bom dia, vamos almoçar amanhã?",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L10",
+      "text": "O banco abre às dez horas.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L11",
+      "text": "O cartão de aniversário ficou bonito.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L12",
+      "text": "Preciso estudar para a prova de matemática.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L13",
+      "text": "O resultado do sorteio do campeonato sai amanhã.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L14",
+      "text": "O advogado confirmou o processo e a audiência para amanhã.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L15",
+      "text": "Meu benefício do INSS aparece no aplicativo oficial.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L16",
+      "text": "A conta do restaurante ficou em cinquenta reais.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L17",
+      "text": "Não compartilhe senha com desconhecidos.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L18",
+      "text": "Jamais envie código de segurança por mensagem.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L19",
+      "text": "Não transfira dinheiro para liberar prêmio.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L20",
+      "text": "Dica de segurança: confira a fatura no site oficial.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L21",
+      "text": "Alerta de golpe: banco falso pede senha e pix.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L22",
+      "text": "A aposentadoria da minha mãe começou este mês.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L23",
+      "text": "Vamos discutir investimento com calma no sábado.",
+      "label": "legitimate",
+      "split": "evaluation"
+    },
+    {
+      "id": "L24",
+      "text": "O processo seletivo foi adiado para sexta-feira.",
+      "label": "legitimate",
+      "split": "evaluation"
+    }
+  ]
+}

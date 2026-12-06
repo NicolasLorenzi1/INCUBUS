@@ -1,0 +1,619 @@
+{
+  "source": "Extensao - Pontuação x Caracteristicas.pdf",
+  "categories": [
+    "Falso Familiar",
+    "Falso Banco",
+    "Falso Advogado",
+    "Falsa Audiência",
+    "Golpe INSS",
+    "Falso Prêmio",
+    "Investimento",
+    "Falso Site"
+  ],
+  "thresholds": {
+    "moderate": 4,
+    "high": 8
+  },
+  "features": [
+    {
+      "label": "PIX",
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "pattern": "\\bpix\\b",
+      "specific": false
+    },
+    {
+      "label": "Transferência",
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "pattern": "\\btransferencias?\\b|\\btransfira\\b|\\btransferir\\b",
+      "specific": false
+    },
+    {
+      "label": "Pedido de dinheiro",
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "pattern": "\\bpedido de dinheiro\\b|\\b(?:preciso|precisamos|necessito) (?:de )?dinheiro\\b|\\b(?:mande|envie|envia|manda|empreste|empresta) (?:o |um pouco de )?dinheiro\\b",
+      "specific": false
+    },
+    {
+      "label": "Urgência",
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pattern": "\\burgencia\\b|\\burgente\\b|\\bimediatamente\\b|\\bagora mesmo\\b",
+      "specific": false
+    },
+    {
+      "label": "Pressão para pagar",
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pattern": "\\b(?:pague|pagar|pagamento) (?:agora|imediatamente|hoje)\\b|\\bpressao para pagar\\b|\\bultimo prazo\\b",
+      "specific": false
+    },
+    {
+      "label": "Troquei de número",
+      "weights": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\b(?:troquei|mudei) (?:de |o )?numero\\b|\\bmeu novo numero\\b",
+      "specific": true
+    },
+    {
+      "label": "Sou seu filho/mãe/pai",
+      "weights": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\bsou (?:o |a )?seu (?:filho|pai)\\b|\\bsou (?:a )?sua (?:filha|mae)\\b|\\bsou seu (?:mae|filha)\\b",
+      "specific": true
+    },
+    {
+      "label": "Número desconhecido",
+      "weights": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "\\bnumero desconhecido\\b|\\bnao conheco (?:esse|este|o) numero\\b",
+      "specific": false
+    },
+    {
+      "label": "Áudio tentando confirmar identidade",
+      "weights": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\baudio tentando confirmar identidade\\b|\\baudio (?:para |pra )?confirmar (?:a |minha |sua )?identidade\\b",
+      "specific": true
+    },
+    {
+      "label": "Banco",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "pattern": "\\bbancos?\\b",
+      "specific": true
+    },
+    {
+      "label": "Cartão",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "pattern": "\\bcart(?:ao|oes)\\b",
+      "specific": true
+    },
+    {
+      "label": "Compra suspeita",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\bcompras? suspeitas?\\b",
+      "specific": true
+    },
+    {
+      "label": "Conta bloqueada",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "pattern": "\\bconta bloqueada\\b|\\bbloqueio (?:da |de )?conta\\b",
+      "specific": true
+    },
+    {
+      "label": "Código de segurança",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "pattern": "\\bcodigo (?:de )?seguranca\\b",
+      "specific": true
+    },
+    {
+      "label": "Senha",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "pattern": "\\bsenha\\b",
+      "specific": true
+    },
+    {
+      "label": "Advogado",
+      "weights": [
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\badvogad[oa]\\b",
+      "specific": true
+    },
+    {
+      "label": "Escritório de advocacia",
+      "weights": [
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\bescritorio de advocacia\\b",
+      "specific": true
+    },
+    {
+      "label": "Processo",
+      "weights": [
+        0,
+        0,
+        2,
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\bprocesso\\b",
+      "specific": true
+    },
+    {
+      "label": "Indenização",
+      "weights": [
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\bindenizacao\\b",
+      "specific": true
+    },
+    {
+      "label": "Valor judicial",
+      "weights": [
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\bvalor judicial\\b|\\bvalores judiciais\\b",
+      "specific": true
+    },
+    {
+      "label": "Taxa processual",
+      "weights": [
+        0,
+        0,
+        3,
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\btaxa processual\\b|\\btaxas processuais\\b",
+      "specific": true
+    },
+    {
+      "label": "Liberar o dinheiro",
+      "weights": [
+        0,
+        0,
+        3,
+        3,
+        2,
+        1,
+        1,
+        0
+      ],
+      "pattern": "\\bliberar (?:o |seu )?dinheiro\\b|\\bliberacao (?:do |de )?dinheiro\\b",
+      "specific": true
+    },
+    {
+      "label": "Audiência",
+      "weights": [
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\baudiencia\\b",
+      "specific": true
+    },
+    {
+      "label": "INSS",
+      "weights": [
+        0,
+        0,
+        1,
+        3,
+        4,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\binss\\b",
+      "specific": true
+    },
+    {
+      "label": "Benefício",
+      "weights": [
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\bbeneficio\\b",
+      "specific": true
+    },
+    {
+      "label": "Aposentadoria",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "pattern": "\\baposentadoria\\b",
+      "specific": true
+    },
+    {
+      "label": "Prêmio",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "pattern": "\\bpremio\\b",
+      "specific": true
+    },
+    {
+      "label": "Sorteio",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "pattern": "\\bsorteio\\b",
+      "specific": true
+    },
+    {
+      "label": "Você ganhou",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "pattern": "\\bvoce ganhou\\b",
+      "specific": true
+    },
+    {
+      "label": "Foi contemplado",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "pattern": "\\bfoi contemplad[oa]\\b",
+      "specific": true
+    },
+    {
+      "label": "Taxa para receber prêmio",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "pattern": "\\btaxa para receber (?:o |seu )?premio\\b",
+      "specific": true
+    },
+    {
+      "label": "Investimento",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "pattern": "\\binvestimento\\b",
+      "specific": true
+    },
+    {
+      "label": "Lucro garantido",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "pattern": "\\blucro garantido\\b",
+      "specific": true
+    },
+    {
+      "label": "Retorno garantido",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "pattern": "\\bretorno garantido\\b",
+      "specific": true
+    },
+    {
+      "label": "Depósito para investir",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "pattern": "\\bdeposito para investir\\b",
+      "specific": true
+    },
+    {
+      "label": "Link",
+      "weights": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3
+      ],
+      "pattern": "\\blink\\b|https?://|\\bwww\\.",
+      "specific": true
+    },
+    {
+      "label": "Clique aqui",
+      "weights": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "pattern": "\\bclique aqui\\b",
+      "specific": true
+    },
+    {
+      "label": "Segunda via",
+      "weights": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "pattern": "\\bsegunda via\\b|\\b2[aoª°]? via\\b",
+      "specific": true
+    },
+    {
+      "label": "Conta/fatura",
+      "weights": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "pattern": "\\bconta\\b|\\bfatura\\b",
+      "specific": true
+    },
+    {
+      "label": "Atualização cadastral",
+      "weights": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "pattern": "\\batualizacao cadastral\\b|\\batualize (?:seu |o )?cadastro\\b",
+      "specific": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+[Unit]
+Description=Bot educativo antigolpes para Telegram
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=2
+
+[Service]
+Type=simple
+User=bot-antigolpes
+Group=bot-antigolpes
+WorkingDirectory=/opt/bot-antigolpes
+EnvironmentFile=/etc/bot-antigolpes.env
+Environment=BOT_MODEL_DIR=/var/lib/bot-antigolpes/models/whisper-base
+Environment=BOT_OFFSET_FILE=/var/lib/bot-antigolpes/offset.txt
+Environment=HF_HUB_OFFLINE=1
+Environment=HF_HUB_DISABLE_TELEMETRY=1
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/bot-antigolpes/venv/bin/python /opt/bot-antigolpes/bot.py
+Restart=on-failure
+RestartSec=10
+StateDirectory=bot-antigolpes
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/bot-antigolpes
+
+[Install]
+WantedBy=multi-user.target
